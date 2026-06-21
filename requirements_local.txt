@@ -1,0 +1,6 @@
+# Install with:  pip install -r requirements_local.txt
+streamlit>=1.40
+transformers>=4.40
+torch>=2.0
+sentencepiece>=0.2     # NLLB's tokenizer needs this
+langdetect>=1.0.9      # for auto-detecting the source language
